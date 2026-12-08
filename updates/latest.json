@@ -1,6 +1,7 @@
 {
   "application": "Konkhmer Studio Pro",
-  "version": "1.0.1",
-  "download_url": "https://konkhmertool.github.io/studiopro/updates/KonkhmerStudioProUpdate-1.0.1.exe",
-  "release_notes": "Describe the changes in this update."
+  "version": "1.0.2",
+  "base_version": "1.0.0",
+  "patch_url": "https://konkhmertool.github.io/studiopro/updates/Konkhmer_Studio_Pro_Update_v1.0.2.zip",
+  "sha256": "975b12848d2f255b4a949d6120e64f6749383c8261f0cf18aab174358dd7dba0"
 }
