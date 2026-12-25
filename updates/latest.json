@@ -1,7 +1,7 @@
 {
   "application": "Konkhmer Studio Pro",
-  "version": "2.0.7",
-  "base_version": "2.0.3",
-  "patch_url": "https://github.com/konkhmertool/studiopro/releases/download/v2.0.7/Konkhmer_Studio_Pro_Update_v2.0.7.zip",
-  "sha256": "e3c36b8a6fd699d1606bfda28ce2d0186aa6050e2d35c8068406803b4f3aba61"
+  "version": "2.0.9",
+  "base_version": "2.0.7",
+  "patch_url": "https://github.com/konkhmertool/studiopro/releases/download/2.0.9/Konkhmer_Studio_Pro_Update_v2.0.9.zip",
+  "sha256": "e65dd39b5a76d676b1a8c9dfe1616cc8937f85ecc080e0f51de7a75816e9e4bd"
 }
